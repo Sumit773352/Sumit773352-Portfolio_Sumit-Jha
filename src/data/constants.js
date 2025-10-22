@@ -177,8 +177,8 @@ export const projects = [
       "material UI",
     ],
     category: "web app",
-    github: "https://github.com/itsrajdeepak/Portfolio",
-    webapp: "https://portfolio-weld-three-47.vercel.app/",
+    github: "https://github.com/Sumit773352/Sumit773352-Portfolio_Sumit-Jha",
+    webapp: "https://sumit773352-portfolio-sumit-jha.vercel.app/",
   },
   
   {
